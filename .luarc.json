@@ -1,0 +1,14 @@
+{
+  "runtime.version": "LuaJIT",
+  "workspace.library": ["${3rd}/love2d/library"],
+  "diagnostics": {
+    "globals": ["love", "console", "flux", "Ark", "EASE", "TEXT_ALIGN"],
+    "disable": [
+      "trailing-space",
+      "lowercase-global",
+      "undefined-field",
+      "inject-field",
+      "need-check-nil"
+    ]
+  }
+}
